@@ -12,7 +12,7 @@ and [Using the dashboard](https://github.com/rangermix/TwitchDropsMiner/wiki/Usi
 | Guide | What you will find |
 | --- | --- |
 | [Installation](https://github.com/rangermix/TwitchDropsMiner/wiki/Installation) | Docker, Compose, source setup, persistent data, and upgrades |
-| [Twitch login](https://github.com/rangermix/TwitchDropsMiner/wiki/Authentication) | Login helper downloads, existing sessions, account replacement, and automatic renewal |
+| [Twitch login](https://github.com/rangermix/TwitchDropsMiner/wiki/Authentication) | Dashboard browser login, existing sessions, logout, and automatic renewal |
 | [Using the dashboard](https://github.com/rangermix/TwitchDropsMiner/wiki/Using-TDM) | Game priorities, campaigns, inventory, ignored rewards, and drop history |
 | [Dashboard access](https://github.com/rangermix/TwitchDropsMiner/wiki/Dashboard-access) | Optional password protection, reverse proxies, and password recovery |
 | [Telegram notifications](https://github.com/rangermix/TwitchDropsMiner/wiki/Telegram-notifications) | Bot setup, testing, saved credentials, and disabling alerts |
