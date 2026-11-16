@@ -15,7 +15,7 @@ and [Using the dashboard](https://github.com/rangermix/TwitchDropsMiner/wiki/Usi
 | [Twitch login](https://github.com/rangermix/TwitchDropsMiner/wiki/Authentication) | Dashboard browser login, existing sessions, logout, and automatic renewal |
 | [Using the dashboard](https://github.com/rangermix/TwitchDropsMiner/wiki/Using-TDM) | Game priorities, campaigns, inventory, ignored rewards, and drop history |
 | [Dashboard access](https://github.com/rangermix/TwitchDropsMiner/wiki/Dashboard-access) | Optional password protection, reverse proxies, and password recovery |
-| [Telegram notifications](https://github.com/rangermix/TwitchDropsMiner/wiki/Telegram-notifications) | Bot setup, testing, saved credentials, and disabling alerts |
+| [Telegram notifications](https://github.com/rangermix/TwitchDropsMiner/wiki/Telegram-notifications) | Bot setup, testing, saved credentials, alert choices, and disabling alerts |
 | [Troubleshooting](https://github.com/rangermix/TwitchDropsMiner/wiki/Troubleshooting) | Login, renewal, progress, connection, and cache problems |
 | [Credits](https://github.com/rangermix/TwitchDropsMiner/wiki/Credits) | Upstream authors, translators, contributors, and project support |
 
