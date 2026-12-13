@@ -11,7 +11,7 @@ and [Using the dashboard](https://github.com/rangermix/TwitchDropsMiner/wiki/Usi
 
 | Guide | What you will find |
 | --- | --- |
-| [Installation](https://github.com/rangermix/TwitchDropsMiner/wiki/Installation) | Docker, Compose, source setup, persistent data, and upgrades |
+| [Installation](https://github.com/rangermix/TwitchDropsMiner/wiki/Installation) | Docker, Compose, local image builds, persistent data, and upgrades |
 | [Twitch login](https://github.com/rangermix/TwitchDropsMiner/wiki/Authentication) | Dashboard browser login, existing sessions, logout, and automatic renewal |
 | [Using the dashboard](https://github.com/rangermix/TwitchDropsMiner/wiki/Using-TDM) | Game priorities, campaigns, inventory, ignored rewards, and drop history |
 | [Dashboard access](https://github.com/rangermix/TwitchDropsMiner/wiki/Dashboard-access) | Optional password protection, reverse proxies, and password recovery |
@@ -21,14 +21,14 @@ and [Using the dashboard](https://github.com/rangermix/TwitchDropsMiner/wiki/Usi
 
 These guides describe the current source tree. Published versions may differ; check
 the [release notes and available assets](https://github.com/rangermix/TwitchDropsMiner/releases)
-for your version. The [installation guide](https://github.com/rangermix/TwitchDropsMiner/wiki/Installation#choose-a-version) explains
-how to use an unreleased source revision without mixing incompatible downloads.
+for your version. The [installation guide](https://github.com/rangermix/TwitchDropsMiner/wiki/Installation#build-a-source-checkout)
+explains how to build a Docker image from a specific revision.
 
 ## Supported use
 
-This is a hobby project for personal use on your own hardware and home network.
-Support is best-effort and limited to that setup. VPS, cloud, other third-party
-hosting, and services operated for other users are outside the support scope.
+This is a hobby project. Best-effort support covers Docker deployments for personal
+use on your own hardware and home network. Direct Python runs, VPS, cloud, other
+third-party hosting, and services operated for other users are not supported.
 Continued compatibility with Twitch is not guaranteed.
 
 Link the correct game account to receive in-game rewards. TDM skips campaigns
